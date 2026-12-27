@@ -1,0 +1,10 @@
+# Aracın yazdığı raporlar
+*_montaj_raporu.*
+
+# Rhino yedekleri
+*.3dmbak
+*.rhl
+
+# Python
+__pycache__/
+*.pyc

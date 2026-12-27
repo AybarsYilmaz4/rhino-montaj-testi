@@ -1,0 +1,35 @@
+{
+ "esik_mm3": 0.02,
+ "bilerek_siki": [
+  [
+   "Tespit vidası",
+   "Bilezik"
+  ]
+ ],
+ "hareketler": [
+  {
+   "ad": "Kolun dönüşü",
+   "parcalar": [
+    "Kol",
+    "Başlık",
+    "Cıvata",
+    "Somun",
+    "Ampul"
+   ],
+   "tur": "don",
+   "merkez": [
+    50,
+    0,
+    0
+   ],
+   "eksen": [
+    0,
+    0,
+    1
+   ],
+   "bas": 0,
+   "son": 355,
+   "adim": 5
+  }
+ ]
+}
